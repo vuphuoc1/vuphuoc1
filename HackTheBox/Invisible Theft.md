@@ -2,8 +2,11 @@
 title: HTB Challenge - Invisible Theft
 date: 2026-12-08 18:30:00 +0700
 categories: [CTF, HackTheBox]
-tags: [forensics, dfir, browser-forensics, chrome-extension]
+tags: [Browser-Forensics, Chrome-Extension]
 difficulty: hard
+image:
+  path: /assets/img/posts/hackthebox.png
+  alt: Invisible Theft
 ---
 
 ## Tổng quan
